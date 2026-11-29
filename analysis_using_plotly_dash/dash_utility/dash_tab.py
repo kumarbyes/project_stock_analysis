@@ -52,10 +52,10 @@ class FinanceTab:
                                         ],width=2),
 
                                     dbc.Col([
-                                                dcc.Graph(id=f"{self.label}_first_plot")
+                                                GraphElement(id=f"{self.label}_first_plot").create_object()
                                         ]),
                                     dbc.Col([
-                                                dcc.Graph(id=f"{self.label}_second_plot")
+                                                GraphElement(id=f"{self.label}_second_plot").create_object()
                                         ],width=4)
 
                                     ])
