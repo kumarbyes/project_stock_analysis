@@ -17,7 +17,7 @@ More about the project is available here on medium [Using design patterns to cre
 
 ### Dataset
 
-Data used in the project is obtained from alpha vantage api. After querying the endpoints, a local postgres database is created. More about data collection I have explained here in the [medium post](https://medium.com/me/stats/post/ecec12a8966f). If run locally, it uses postgres database. If run on python anywhere, it uses CSV files. 
+Data used in the project is obtained from alpha vantage api. After querying the endpoints, a local postgres database is created. More about data collection I have explained here in the [Automating Fundamental Analysis: Building a PostgreSQL Pipeline with SQLAlchemy](https://medium.com/me/stats/post/ecec12a8966f). If run locally, it uses postgres database. If run on python anywhere, it uses CSV files. 
 
 ### Requirements
 
@@ -37,8 +37,8 @@ The following folders exist at the moment:
 
 A nice Plotly dashboard is available here...
 
-[Dashbaord](https://srikrishnanb.pythonanywhere.com/)
+[Dashboard](https://srikrishnanb.pythonanywhere.com/)
 
 ### Licensing
 
-[License](LICENSE.txt)
+[License](../LICENSE.txt)
