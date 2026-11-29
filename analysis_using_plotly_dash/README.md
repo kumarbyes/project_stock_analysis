@@ -1,6 +1,6 @@
 # Analysis using Plotly Dash
 
-![Project Header](../images/Plotly Stock Analysis Dashboard.png)
+![Project Header](../images/Plotly_Stock_Analysis_Dashboard.png)
 
 ## Table of Contents
 - [Project Dscription](#project-description)
