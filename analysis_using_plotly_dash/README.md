@@ -12,7 +12,8 @@
 
 ### Project Description
 
-This is part three of the object where Ploty dashboard is created using object oriented design princicples in python. The user can analyse the financial statements of the top 100 listed companies in the US. This dashboard puts the power in the hands of the user to click through the different elements of the dashboard and make an informed decision about various stocks, compare different stocks or compare different entities of a single stock. 
+This is part three of the object where Ploty dashboard is created using object oriented design princicples in python. The user can analyse the financial statements of the top 100 listed companies in the US. This dashboard puts the power in the hands of the user to click through the different elements of the dashboard and make an informed decision about various stocks, compare different stocks or compare different entities of a single stock.
+More about the project is available here on medium [Using design patterns to create Plotly Dashboard](https://medium.com/@kumar.byes/using-design-patterns-to-create-plotly-dashboard-82659d82b5af) 
 
 ### Dataset
 
