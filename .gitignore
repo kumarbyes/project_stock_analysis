@@ -3,7 +3,8 @@ stock_db/data
 stock_db/test.txt
 
 # Ignore the virtual environment
-stock_analysis_venv/
+.venv
+stock_analysis_venv
 
 # Ignore all API keys and secrets
 alpha_vantage_api/__pycache__
@@ -27,3 +28,6 @@ analysis_using_plotly_dash/design_patterns
 analysis_using_plotly_dash/data
 analysis_using_plotly_dash/test.ipynb
 analysis_using_plotly_dash/dash_app.ipynb
+
+#mlflow
+mlflow/
