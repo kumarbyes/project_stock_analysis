@@ -1,6 +1,6 @@
 # project_stock_analysis
 
-![Project Header](images/github_header.png)
+![Project Header](others/images/github_header.png)
 
 ## Table of Contents
 - [Project Motivation](#project-motivation)

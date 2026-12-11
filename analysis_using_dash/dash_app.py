@@ -9,10 +9,10 @@ from pathlib import Path
 
 #from statement_utility import BalanceSheetTable, CashFlowTable, IncomeStatementTable, Stock
 #from statement_utility import DatabaseLoader
-from statement_utility import CSVLoader
-from statement_utility import IncomeStatement,BalanceSheet,CashFlowStatement
-from plot_utility import BarGraph,LineGraph,PieGraph,HorizontalBarGraph,WaterfallPlot
-from dash_utility import FinanceTab
+from project_stock_analysis.statement_utility import CSVLoader
+from project_stock_analysis.statement_utility import IncomeStatement,BalanceSheet,CashFlowStatement
+from project_stock_analysis.plot_utility import BarGraph,LineGraph,PieGraph,HorizontalBarGraph,WaterfallPlot
+from project_stock_analysis.dash_utility import FinanceTab
 
 template_name = "superhero"
 dbc_css = "https://cdn.jsdelivr.net/gh/AnnMarieW/dash-bootstrap-templates/dbc.min.css"

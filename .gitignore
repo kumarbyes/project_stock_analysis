@@ -1,33 +1,24 @@
 # Ignore the data folders
 stock_db/data
-stock_db/test.txt
+data/
 
 # Ignore the virtual environment
 .venv
-stock_analysis_venv
 
 # Ignore all API keys and secrets
-alpha_vantage_api/__pycache__
-alpha_vantage_api/stocks
-alpha_vantage_api/api_key.txt
+api_keys/
 
 #Ignore db password
 querying_using_sqlalchemy/db_password.txt
 querying_using_sqlalchemy/csv
 
-#alpaca
-alpaca_api/
-
-#polygon
-polygon_api/ohlcv.csv
-polygon_api/ohlcv
-polygon_api/key.txt
+#All apis
+others/alpaca_api
+others/alpha_vantage_api
+others/polygon_api
 
 #Ignore learning files
-analysis_using_plotly_dash/design_patterns
-analysis_using_plotly_dash/data
-analysis_using_plotly_dash/test.ipynb
-analysis_using_plotly_dash/dash_app.ipynb
+learning/
 
 #mlflow
 mlflow/
